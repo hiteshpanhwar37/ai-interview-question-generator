@@ -1,0 +1,53 @@
+Role,Type,Question
+Data Scientist,Technical,What is overfitting?
+Data Scientist,Technical,Explain bias vs variance.
+Data Scientist,Technical,What is regression?
+Data Scientist,Technical,What is classification?
+Data Scientist,Technical,Explain decision trees.
+Data Scientist,Technical,What is cross-validation?
+Data Scientist,Technical,What is feature engineering?
+Data Scientist,Technical,Explain gradient descent.
+Data Scientist,Behavioral,Tell me about a challenge you faced.
+Data Scientist,Behavioral,How do you handle deadlines?
+Data Scientist,Behavioral,Describe a team project.
+Data Scientist,Behavioral,How do you deal with failure?
+Data Scientist,Behavioral,How do you learn new skills?
+Web Developer,Technical,What is HTML?
+Web Developer,Technical,Explain CSS Flexbox.
+Web Developer,Technical,What is JavaScript?
+Web Developer,Technical,Explain DOM.
+Web Developer,Technical,What is responsive design?
+Web Developer,Technical,Explain REST API.
+Web Developer,Technical,What is Git?
+Web Developer,Technical,Explain asynchronous programming.
+Web Developer,Behavioral,How do you manage deadlines?
+Web Developer,Behavioral,Tell me about a difficult bug you fixed.
+Web Developer,Behavioral,How do you handle feedback?
+Web Developer,Behavioral,Describe a team experience.
+Web Developer,Behavioral,How do you prioritize tasks?
+Machine Learning Engineer,Technical,What is supervised learning?
+Machine Learning Engineer,Technical,Explain unsupervised learning.
+Machine Learning Engineer,Technical,What is neural network?
+Machine Learning Engineer,Technical,Explain overfitting in ML.
+Machine Learning Engineer,Technical,What is feature scaling?
+Machine Learning Engineer,Technical,Explain random forest.
+Machine Learning Engineer,Technical,What is model evaluation?
+Machine Learning Engineer,Technical,Explain confusion matrix.
+Machine Learning Engineer,Behavioral,How do you solve complex problems?
+Machine Learning Engineer,Behavioral,Describe a challenging ML project.
+Machine Learning Engineer,Behavioral,How do you stay updated with trends?
+Machine Learning Engineer,Behavioral,How do you work in a team?
+Machine Learning Engineer,Behavioral,How do you handle project pressure?
+Software Engineer,Technical,What is OOP?
+Software Engineer,Technical,Explain inheritance.
+Software Engineer,Technical,What is polymorphism?
+Software Engineer,Technical,Explain data structures.
+Software Engineer,Technical,What is algorithm complexity?
+Software Engineer,Technical,Explain recursion.
+Software Engineer,Technical,What is a database?
+Software Engineer,Technical,Explain API.
+Software Engineer,Behavioral,Tell me about yourself.
+Software Engineer,Behavioral,How do you handle deadlines?
+Software Engineer,Behavioral,Describe a difficult project.
+Software Engineer,Behavioral,How do you debug issues?
+Software Engineer,Behavioral,How do you manage teamwork?
